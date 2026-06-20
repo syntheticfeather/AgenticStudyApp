@@ -1,0 +1,56 @@
+.cl-block {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 14px 18px; margin-bottom: 24px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+}
+.cl-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 10px; }
+.cl-title { font-size: 13px; font-weight: 600; color: var(--text); }
+.cl-meta { font-size: 10px; color: var(--text-dim); }
+
+.cl-path-scroll {
+  overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--border) transparent;
+}
+.cl-path-scroll::-webkit-scrollbar { height: 3px; }
+.cl-path-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+.cl-path-track { display: flex; align-items: flex-start; width: 100%; }
+
+.cl-node-wrap {
+  flex: 1; min-width: 80px; display: flex; justify-content: center;
+  position: relative;
+}
+
+.cl-node { display: flex; flex-direction: column; align-items: center; cursor: pointer; }
+.cl-circle {
+  width: 36px; height: 36px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px; font-weight: 600; border: 1.5px solid;
+  transition: all 0.2s; font-family: var(--font-mono);
+}
+.cl-circle.normal { border-color: var(--border); background: var(--surface); color: var(--text-dim); }
+.cl-circle.done { border-color: var(--accent-green); background: rgba(74,124,89,0.08); color: var(--accent-green); }
+.cl-circle.active { border-color: var(--accent-blue); background: var(--accent-light); color: var(--accent-blue); box-shadow: 0 0 0 3px var(--accent-glow); }
+.cl-circle:hover { transform: scale(1.1); }
+
+.cl-label {
+  font-size: 10px; color: var(--text-dim); margin-top: 3px;
+  text-align: center; max-width: 90px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.cl-label.active { color: var(--accent-blue); }
+
+.cl-conn {
+  position: absolute; right: -10%; top: 18px;
+  display: flex; align-items: center; width: 24%; pointer-events: none;
+}
+.cl-line { flex: 1; height: 2px; background: var(--border); border-radius: 1px; }
+.cl-line.done { background: var(--accent-green); }
+.cl-arr { color: var(--text-dim); font-size: 15px; margin-left: -4px; flex-shrink: 0; }
+
+.cl-continue-btn {
+  margin-top: 10px;
+  background: var(--accent-blue); color: #fff; border: none;
+  padding: 6px 18px; border-radius: 6px; font-size: 12px; font-weight: 600;
+  cursor: pointer; transition: background 0.15s;
+}
+.cl-continue-btn:hover { background: #3d5db5; }

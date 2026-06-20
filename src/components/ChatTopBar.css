@@ -1,0 +1,18 @@
+.ctb-bar {
+  display: flex; align-items: center; justify-content: flex-end;
+  gap: 12px; width: 100%;
+}
+.ctb-title { font-size: 13px; font-weight: 500; color: var(--text-dim); }
+.ctb-actions { display: flex; gap: 8px; }
+.ctb-btn {
+  background: var(--card); border: 1px solid var(--border);
+  color: var(--text-mid); padding: 5px 14px; border-radius: 6px;
+  font-size: 12px; cursor: pointer; transition: all .15s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  font-weight: 500;
+}
+.ctb-btn:hover {
+  border-color: var(--accent-blue); color: var(--accent-blue);
+  background: var(--accent-light);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}

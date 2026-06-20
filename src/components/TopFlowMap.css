@@ -1,0 +1,61 @@
+.top-flow { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; }
+.top-flow-header { margin-bottom: 4px; }
+.top-flow-title { font-size: 11px; font-weight: 500; color: var(--text-dim); text-transform: uppercase; letter-spacing: .5px; }
+
+.flow-scroll {
+  overflow-x: auto; overflow-y: hidden;
+  scrollbar-width: thin; scrollbar-color: var(--border) transparent;
+  width: 100%; display: flex; align-items: center;
+}
+.flow-scroll::-webkit-scrollbar { height: 3px; }
+.flow-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+.flow-track { display: flex; align-items: flex-start; width: 100%; }
+
+/* 4 nodes always visible, evenly distributed */
+.flow-node-wrap {
+  flex: 0 0 16.66%; min-width: 70px;
+  display: flex; justify-content: center;
+  position: relative;
+}
+.flow-node { display: flex; flex-direction: column; align-items: center; }
+.flow-circle {
+  width: 38px; height: 38px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 600; border: 1.5px solid var(--border);
+  transition: all 0.2s; cursor: pointer; position: relative;
+  font-family: var(--font-mono);
+  background: var(--surface); color: var(--text-dim);
+}
+.flow-circle:hover { border-color: var(--accent-blue); transform: translateY(-1px); }
+
+.flow-circle.key { border-color: var(--accent-orange); background: rgba(184,92,56,0.06); color: var(--accent-orange); }
+.flow-circle.done { border-color: var(--accent-green); background: rgba(74,124,89,0.08); color: var(--accent-green); }
+.flow-circle.active {
+  border-color: var(--accent-blue); background: var(--accent-light);
+  color: var(--accent-blue); box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.flow-check {
+  position: absolute; top: -4px; right: -4px;
+  width: 15px; height: 15px; border-radius: 50%; background: var(--accent-green);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 8px; color: #fff;
+}
+
+.flow-label {
+  font-size: 11px; color: var(--text-dim); margin-top: 4px;
+  text-align: center; max-width: 80px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.flow-label.active { color: var(--accent-blue); }
+
+.flow-connector {
+  position: absolute; right: -10%; top: 19px;
+  display: flex; align-items: center; width: 24%; pointer-events: none;
+}
+.flow-line { flex: 1; height: 2px; background: var(--border); border-radius: 1px; }
+.flow-line.done { background: var(--accent-green); }
+.flow-arrow { color: var(--text-dim); font-size: 15px; margin-left: -4px; flex-shrink: 0; }
+
+.top-flow-empty { display: flex; align-items: center; justify-content: center; }
+.top-flow-empty-text { font-size: 12px; color: var(--text-dim); font-style: italic; }

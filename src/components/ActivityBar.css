@@ -1,0 +1,18 @@
+.activity-bar {
+  width: 52px; flex-shrink: 0; background: var(--surface);
+  border-right: 1px solid var(--border);
+  display: flex; flex-direction: column; align-items: center;
+  padding-top: 12px; gap: 6px;
+}
+.activity-icon {
+  width: 34px; height: 34px; border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px; cursor: pointer; transition: all 0.15s;
+  color: var(--text-dim); position: relative;
+}
+.activity-icon:hover { background: rgba(0,0,0,0.04); color: var(--text-mid); }
+.activity-icon.active { background: var(--accent-light); color: var(--accent-blue); }
+.activity-icon.active::before {
+  content: ''; position: absolute; left: 0; top: 6px; bottom: 6px;
+  width: 2px; background: var(--accent-blue); border-radius: 0 2px 2px 0;
+}

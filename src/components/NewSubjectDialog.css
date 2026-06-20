@@ -1,0 +1,38 @@
+.nsd-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.4);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 100; animation: nsdFade 0.15s ease;
+}
+@keyframes nsdFade { from { opacity: 0; } to { opacity: 1; } }
+
+.nsd-dialog {
+  background: var(--card); border: 1px solid var(--border-light);
+  border-radius: 12px; padding: 24px; width: 380px; max-width: 90vw;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  animation: nsdSlide 0.2s ease;
+}
+@keyframes nsdSlide { from { transform: translateY(-12px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+.nsd-title { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+.nsd-desc { font-size: 12px; color: var(--text-dim); margin-bottom: 16px; line-height: 1.4; }
+.nsd-input {
+  width: 100%; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 6px; padding: 8px 12px; font-size: 13px; color: var(--text);
+  outline: none; font-family: inherit; margin-bottom: 16px;
+}
+.nsd-input:focus { border-color: var(--accent-blue); }
+.nsd-input::placeholder { color: var(--text-muted); }
+
+.nsd-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.nsd-cancel {
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text-dim); padding: 6px 16px; border-radius: 6px;
+  font-size: 12px; cursor: pointer;
+}
+.nsd-cancel:hover { color: var(--text); }
+.nsd-create {
+  background: var(--accent-blue); color: #fff; border: none;
+  padding: 6px 20px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.nsd-create:disabled { opacity: 0.4; cursor: default; }
+.nsd-create:not(:disabled):hover { background: #3d5db5; }

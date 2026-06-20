@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4b6ecc"/>
+      <stop offset="100%" stop-color="#3d5db5"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <!-- Open book -->
+  <g transform="translate(34,28)" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 12 Q33-4 60 12" fill="rgba(255,255,255,0.15)"/>
+    <path d="M60 12 Q33-4 2 12" fill="none"/>
+    <path d="M2 12 L2 58 Q33 42 60 58" fill="rgba(255,255,255,0.1)"/>
+    <path d="M60 12 L60 58 Q33 42 2 58" fill="none"/>
+    <!-- Spine -->
+    <line x1="2" y1="12" x2="2" y2="58"/>
+    <line x1="60" y1="12" x2="60" y2="58"/>
+  </g>
+  <!-- SP initials -->
+  <text x="64" y="108" text-anchor="middle" font-family="Geist, sans-serif" font-weight="700" font-size="16" fill="#fff" letter-spacing="2">SP</text>
+</svg>
